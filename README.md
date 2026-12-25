@@ -5,6 +5,8 @@
 An independent community project comparing first-generation BMW EntryNav units.
 Start with the [hardware table](hardware-database/README.md), [update analysis](firmware-research/usb-graphics.md) or [research questions](knowledge-base/README.md).
 
+Collaborators may merge their own research pull requests. See the [contribution guide](CONTRIBUTING.md) for authorship and review.
+
 ## Contribute a unit
 
 Copy a JSON record under hardware-database to a unique filename. Use one
@@ -15,8 +17,7 @@ navigation. Leave out unknown packages. Do not infer a role from a nearby ID.
 
 Run `python3 build.py` and `node test_site.js` with Python 3.10+ and include the regenerated table
 and docs/index.html in your pull request. Open docs/index.html locally to
-preview it. Editors review the source, privacy and generated changes before
-merging. To contribute without Git, post a sanitized row in an issue.
+preview it. Review sources, privacy and generated changes before merging. To contribute without Git, post a sanitized row in an issue.
 
 ## Editorial policy
 
