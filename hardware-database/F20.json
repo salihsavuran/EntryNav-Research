@@ -1,0 +1,28 @@
+{
+  "chassis": "F20",
+  "ecu": "ENTRYNAV",
+  "navigation": "Non-nav",
+  "hwel": "00002747-004.001.007",
+  "btld": "00001ABA-100.011.001",
+  "swfl": {
+    "00002250": "100.008.003",
+    "00002251": "100.008.003",
+    "0000225D": "100.011.001",
+    "0000225F": "100.011.001",
+    "000022C4": "100.008.001",
+    "0000245B": "100.011.001",
+    "0000245C": "100.011.001",
+    "0000245D": "100.011.001",
+    "0000245E": "100.011.001",
+    "0000245F": "100.008.003",
+    "00002460": "100.008.003",
+    "00002461": "100.008.003",
+    "00002462": "100.008.003",
+    "00002465": "100.011.001",
+    "00002466": "100.011.001",
+    "0000246D": "100.011.001"
+  },
+  "source": "https://github.com/mahmoodali-01/entrynav1-carplay/issues/2#issuecomment-8067660525",
+  "note": "Owner-reported diagnostic inventory. Navigation absence confirmed separately.",
+  "reference": "https://github.com/mahmoodali-01/entrynav1-carplay/issues/2#issuecomment-8067944244"
+}

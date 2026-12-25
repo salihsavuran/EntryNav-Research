@@ -1,0 +1,30 @@
+{
+  "chassis": "F48",
+  "ecu": "HU_ENTRYNAV",
+  "navigation": "ROUTE",
+  "hwel": "00001703-004.003.003",
+  "btld": "00001ABA-130.026.001",
+  "swfl": {
+    "00002250": "130.026.001",
+    "00002251": "130.026.001",
+    "0000225E": "130.026.001",
+    "0000225F": "130.026.001",
+    "000022C4": "130.026.001",
+    "0000245B": "130.026.001",
+    "0000245C": "130.026.001",
+    "0000245D": "130.026.001",
+    "0000245E": "130.026.001",
+    "0000245F": "130.026.001",
+    "00002460": "130.026.001",
+    "00002461": "130.026.001",
+    "00002462": "130.026.001",
+    "00002465": "130.026.001",
+    "00002466": "130.026.001",
+    "00002468": "130.026.001",
+    "0000246D": "130.026.001",
+    "0000268D": "130.026.001"
+  },
+  "source": "https://github.com/mahmoodali-01/entrynav1-carplay/issues/2#issuecomment-8066993818",
+  "note": "Owner-reported identifiers and published component map. Software analysis is static.",
+  "reference": "https://github.com/mahmoodali-01/entrynav1-carplay/blob/01c2d92443b27ec236a136ea4db800cb553ac987/docs/entrynavlab/130.026.001/package-map.json"
+}

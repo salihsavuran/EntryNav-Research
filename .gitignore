@@ -1,0 +1,9 @@
+__pycache__/
+private/
+*.bin
+*.zip
+*.elf
+*.img
+*.log
+*.pcap*
+.env*
