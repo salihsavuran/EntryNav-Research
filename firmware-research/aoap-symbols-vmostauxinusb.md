@@ -2,7 +2,7 @@
 
 ## Decision
 
-The three UPD07032 multimedia variants contain AOAP-related callback
+The four UPD07032 multimedia variants contain AOAP-related callback
 names and A4ATUI identifiers in `media/bin/vmostAuxInUSB`. These strings
 suggest session handling and Terminal Mode support. Establishing protocol
 coverage, activation and the link to the [ceconn plugin](ceconn-android-plugin.md)
@@ -14,7 +14,7 @@ Offline inspection of `media/bin/vmostAuxInUSB` from UPD07032 (owner-held
 official BMW update package). ELF 32-bit LSB executable, ARM EABI5, stripped,
 interpreter `/lib/ld-linux.so.3`. The names below are search terms observed in the executable.
 The review checked callback strings and C++ method names across multimedia
-versions 010.013.011, 110.005.011 and 130.008.020. Signature verification
+versions 010.013.011, 110.005.011, 130.008.020 and 130.009.020. Signature verification
 and execution were outside the scope of this static inspection.
 
 ## What the binary establishes
