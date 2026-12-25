@@ -1,27 +1,23 @@
-# ceconn Android plugin: referenced and configured, not enabled
+# ceconn Android plugin configuration in two USB updates
 
-## Decision
-
-Across two independently-sourced official update packages, the connectivity
-daemon's Android plugin is referenced by path and has its protocol version
-range configured, but is not turned on by the same enable flag that activates
-the MTP, Apple and mass-storage plugins. This is a configuration observation,
-not a protocol result: it does not establish that setting the flag would
-produce a working Android Auto session.
+The inspected configuration lists an Android plugin path and protocol
+range. The PLUGIN block contains explicit enable flags for MTP, APPLE,
+MSD and DUMMY. The Android flag is absent. Runtime defaults and Android
+Auto support remain unverified.
 
 ## Evidence boundary
 
-Offline inspection of two owner-held official BMW update packages: UPD07032
-(multimedia/connectivity update, 130.x/2017 branch) and UPD07041
-(multimedia/connectivity update, 110.x/2018 branch). The file examined in
-both is `ceconn/etc/custom.conf`, extracted from each package's ceconn
-member. No BMW signature authentication was performed. No archive contents
-were mounted, installed or executed.
+Static inspection covered `ceconn/etc/custom.conf` in the following
+SWUP 0000244D payloads. Each archive was read in memory. Signature
+authentication and execution were outside the review.
 
-## What the files establish
+| Update | Inspected component versions |
+|---|---|
+| UPD07032 | 010.013.011, 110.005.011, 130.008.020 |
+| UPD07041 | 110.005.011 |
 
-Both `custom.conf` files are identical in the relevant sections, despite
-belonging to different SWFL version families:
+The 110.005.011 version appears in both updates. All four observations
+have the following settings in common.
 
 ```
 # PLUGIN
@@ -32,7 +28,7 @@ DUMMY=YES
 ```
 
 No `ANDROID=YES` line is present in either file. The adjacent path block
-still lists a resolvable plugin path:
+still lists a plugin path:
 
 ```
 # PLUGIN PATH
@@ -52,23 +48,11 @@ MD5_SUM=NO
 | Area | Confirmed in these two samples | Limit or inference |
 |---|---|---|
 | Enablement | `ANDROID_PATH` is defined and a protocol version range (2-10) is configured | No `ANDROID=YES` in the PLUGIN block that activates MTP/APPLE/MSD/DUMMY |
-| Binary presence | Not checked in this pass | Whether `libAndroid_plugin.so` exists as a file in these packages, versus only being referenced by path, is unverified |
-| Cross-version consistency | Two different SWFL/version families (130.x/2017, 110.x/2018) carry byte-identical PLUGIN and ANDROID blocks | Does not establish BMW's intent, a known toggle mechanism, or runtime behavior if the flag were set |
-| Protocol range | `MIN_VERSION_PROTOCOL=2` / `MAX_VERSION_PROTOCOL=10` | This numbers a version range in the plugin's own config; it is not independently cross-checked against any public AOAP specification here |
+| Binary presence | All four inspected payloads contain the ELF file `ceconn/lib/ceconn/plugins/libAndroid_plugin.so.0.0.1` | Resolution of the configured path on an installed system remains open |
+| Protocol range | Minimum 2, maximum 10 | The configuration alone leaves the protocol identity open |
 
-## Next evidence and stop conditions
+## Next evidence
 
-1. Confirm whether `libAndroid_plugin.so` exists as an actual file in these
-   packages' extracted trees, not only as a configured path.
-2. If present, static-analyze its ELF dependencies and exported symbols the
-   same way `Connectivity`/`ConnStarter` were checked elsewhere in this
-   project, without executing it.
-3. Toggling `ANDROID=YES` is a live-system configuration change on real
-   hardware. Evaluate integrity-check and recovery risk before attempting it
-   -- this unit's firmware carries a signed hash database (FIS) that may
-   flag or revert an unexpected config change, and a bad flip could leave
-   the connectivity daemon in an inconsistent state until investigated.
-
-Sources: UPD07032.bin, UPD07041.bin (owner-held official BMW update
-packages, offline extraction). No firmware, keys or vehicle identifiers
-belong in this repository.
+Compare the plugin's dynamic dependencies and exported symbols with the
+[callback names in vmostAuxInUSB](aoap-symbols-vmostauxinusb.md). Record
+the package version and distinguish imports from definitions.
