@@ -1,0 +1,28 @@
+{
+  "chassis": "F20",
+  "ecu": "HU_ENTRYNAV",
+  "navigation": "Non-nav",
+  "hwel": "000019F7-004.002.001",
+  "btld": "00001ABA-130.008.001",
+  "swfl": {
+    "00002250": "130.008.001",
+    "00002251": "130.008.001",
+    "000022C4": "130.008.001",
+    "0000245B": "130.008.001",
+    "0000245C": "130.008.001",
+    "0000245D": "130.008.001",
+    "0000245E": "130.008.001",
+    "0000245F": "130.008.001",
+    "00002460": "130.008.001",
+    "00002461": "130.008.001",
+    "00002462": "130.008.001",
+    "0000225D": "130.008.003",
+    "0000225F": "130.008.003",
+    "00002465": "130.008.003",
+    "00002466": "130.008.003",
+    "0000246D": "130.008.003"
+  },
+  "source": "https://github.com/mahmoodali-01/entrynav1-carplay/issues/2#issuecomment-8101167751",
+  "note": "Physical unit, owner live read-only UDS (ENET/macOS): HWEL, BTLD, SWFL and Non-nav verified first-hand. ABI (ARM32 EABI5 hard-float, /lib/ld-linux.so.3) is static analysis of UPD07044. /dev/i2c-0 and /dev/snd/pcmC0D1p are config-declared, not hardware-verified.",
+  "reference": "https://github.com/mahmoodali-01/entrynav1-carplay/issues/2"
+}

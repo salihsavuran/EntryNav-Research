@@ -2,8 +2,32 @@
 
 | Chassis | ECU | Navigation | HWEL | BTLD | SWFL count |
 |---|---|---|---|---|---|
+| [F20](https://github.com/mahmoodali-01/entrynav1-carplay/issues/2#issuecomment-8101167751) | HU_ENTRYNAV | Non-nav | 000019F7-004.002.001 | 00001ABA-130.008.001 | 16 |
 | [F20](https://github.com/mahmoodali-01/entrynav1-carplay/issues/2#issuecomment-8067660525) | ENTRYNAV | Non-nav | 00002747-004.001.007 | 00001ABA-100.011.001 | 16 |
 | [F48](https://github.com/mahmoodali-01/entrynav1-carplay/issues/2#issuecomment-8066993818) | HU_ENTRYNAV | ROUTE | 00001703-004.003.003 | 00001ABA-130.026.001 | 18 |
+
+## F20 · 000019F7-004.002.001
+
+[Evidence](https://github.com/mahmoodali-01/entrynav1-carplay/issues/2)
+
+| SWFL | Version |
+|---|---|
+| 00002250 | 130.008.001 |
+| 00002251 | 130.008.001 |
+| 0000225D | 130.008.003 |
+| 0000225F | 130.008.003 |
+| 000022C4 | 130.008.001 |
+| 0000245B | 130.008.001 |
+| 0000245C | 130.008.001 |
+| 0000245D | 130.008.001 |
+| 0000245E | 130.008.001 |
+| 0000245F | 130.008.001 |
+| 00002460 | 130.008.001 |
+| 00002461 | 130.008.001 |
+| 00002462 | 130.008.001 |
+| 00002465 | 130.008.003 |
+| 00002466 | 130.008.003 |
+| 0000246D | 130.008.003 |
 
 ## F20 · 00002747-004.001.007
 
