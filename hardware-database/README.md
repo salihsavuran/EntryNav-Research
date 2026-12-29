@@ -5,6 +5,7 @@
 | [F20](https://github.com/mahmoodali-01/entrynav1-carplay/issues/2#issuecomment-8101167751) | HU_ENTRYNAV | Non-nav | 000019F7-004.002.001 | 00001ABA-130.008.001 | 16 |
 | [F20](https://github.com/mahmoodali-01/entrynav1-carplay/issues/2#issuecomment-8067660525) | ENTRYNAV | Non-nav | 00002747-004.001.007 | 00001ABA-100.011.001 | 16 |
 | [F48](https://github.com/mahmoodali-01/entrynav1-carplay/issues/2#issuecomment-8066993818) | HU_ENTRYNAV | ROUTE | 00001703-004.003.003 | 00001ABA-130.026.001 | 18 |
+| [F55](https://github.com/salihsavuran/EntryNav-Research/issues/4#issuecomment-8160675970) | HU_ENTRYNAV | ROUTE | 00001705-004.003.003 | 00001ABA-130.011.001 | 17 |
 
 ## F20 · 000019F7-004.002.001
 
@@ -76,3 +77,27 @@
 | 00002468 | 130.026.001 |
 | 0000246D | 130.026.001 |
 | 0000268D | 130.026.001 |
+
+## F55 · 00001705-004.003.003
+
+[Evidence](https://github.com/salihsavuran/EntryNav-Research/issues/4#issuecomment-8160675970)
+
+| SWFL | Version |
+|---|---|
+| 00002250 | 130.013.001 |
+| 00002251 | 130.013.001 |
+| 0000225E | 130.015.001 |
+| 0000225F | 130.015.001 |
+| 000022C4 | 130.011.001 |
+| 0000245B | 130.011.001 |
+| 0000245C | 130.011.001 |
+| 0000245D | 130.011.001 |
+| 0000245E | 130.011.001 |
+| 0000245F | 130.013.001 |
+| 00002460 | 130.013.001 |
+| 00002461 | 130.013.001 |
+| 00002462 | 130.013.001 |
+| 00002465 | 130.015.001 |
+| 00002466 | 130.015.001 |
+| 0000246D | 130.015.001 |
+| 0000268D | 130.011.001 |

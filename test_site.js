@@ -13,7 +13,7 @@ const elements={},document={getElementById:id=>elements[id]??=new Element(),crea
 vm.runInNewContext(source,{document,Option:Element},{timeout:1000});
 const {query,nav,cards}=elements;
 assert(cards.children.length>=2);
-for(const [term,filter,expected] of [['225d','Non-nav','F20'],['225e','ROUTE','F48'],['00002747','','F20']]){
+for(const [term,filter,expected] of [['00001705','ROUTE','F55'],['225d','Non-nav','F20'],['225e','ROUTE','F48'],['00002747','','F20']]){
  query.value=term;nav.value=filter;query.oninput();
  assert(cards.children.some(card=>card.children[0].children[0].textContent===expected));
 }

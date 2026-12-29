@@ -1,0 +1,29 @@
+{
+  "chassis": "F55",
+  "ecu": "HU_ENTRYNAV",
+  "navigation": "ROUTE",
+  "hwel": "00001705-004.003.003",
+  "btld": "00001ABA-130.011.001",
+  "swfl": {
+    "00002250": "130.013.001",
+    "00002251": "130.013.001",
+    "0000225E": "130.015.001",
+    "0000225F": "130.015.001",
+    "000022C4": "130.011.001",
+    "0000245B": "130.011.001",
+    "0000245C": "130.011.001",
+    "0000245D": "130.011.001",
+    "0000245E": "130.011.001",
+    "0000245F": "130.013.001",
+    "00002460": "130.013.001",
+    "00002461": "130.013.001",
+    "00002462": "130.013.001",
+    "00002465": "130.015.001",
+    "00002466": "130.015.001",
+    "0000246D": "130.015.001",
+    "0000268D": "130.011.001"
+  },
+  "source": "https://github.com/salihsavuran/EntryNav-Research/issues/4#issuecomment-8160675970",
+  "note": "2017 MINI One D, factory ROUTE. Owner coldos96 transcribed 17 SWFL entries from BimmerLink. CAFD 00000DED-003.015.037, I-level F056-17-03-502. 6.5-inch display, resolution unverified.",
+  "reference": "https://github.com/salihsavuran/EntryNav-Research/issues/4#issuecomment-8160675970"
+}
