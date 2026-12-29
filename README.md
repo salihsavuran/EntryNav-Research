@@ -27,18 +27,3 @@ submit material you can share publicly. No VINs, serials, raw exports,
 screenshots with personal information, credentials, firmware or binaries.
 For corrections cite the record and evidence. This project is independent
 of BMW. Emulator development lives at [EntryNavLab](https://github.com/salihsavuran/EntryNavLab).
-
-## Licensing
-
-- **Software** — [MIT](LICENSE) covers build.py, test_site.js and the website template, including its scripts and styles. Keep the copyright and permission notice when redistributing the software.
-- **Research and data** — Original project Markdown and hardware records are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) ([legal terms](https://creativecommons.org/licenses/by/4.0/legalcode.en)), subject to the exceptions below. Credit the named authors, link to the source and license, retain supplied notices and indicate changes. Commercial reuse is allowed.
-
-### Exceptions
-
-No license is granted here for these earlier contributions pending permission from their authors.
-
-- [AOAP symbol research](firmware-research/aoap-symbols-vmostauxinusb.md)
-- [ceconn Android plugin research](firmware-research/ceconn-android-plugin.md)
-- [F20 130.008 record](hardware-database/F20-130008.json) and its accompanying contributor notes
-
-The generated atlas and hardware table preserve each component's terms, including these exceptions. Third-party excerpts, linked materials, logos and proprietary software retain their own terms. No rights in BMW firmware are granted. Facts that are free to use remain free to use.

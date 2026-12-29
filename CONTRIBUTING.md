@@ -35,13 +35,3 @@ for the claims and decides what to publish.
 - For data or website changes, run `python3 build.py` and `node test_site.js`.
   Inspect the generated table and docs/index.html. Include both when changed.
   Check the diff and links. GitHub Pages publishes from main under docs.
-
-## Licensing new contributions
-
-By submitting new work for inclusion after this policy takes effect, you agree
-to license your original software under [MIT](LICENSE) and your original
-research, documentation and data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-You retain ownership. Identify third-party material and its terms before
-submission. If you cannot grant the applicable rights, discuss the source
-in an issue before submitting it. This policy does not relicense previous
-contributions. See [scope and exceptions](README.md#licensing).
